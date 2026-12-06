@@ -1,1 +1,114 @@
+# ============================================
+# .gitignore for a slide-deck / presentation repo
+# (keeps the slides, drops the junk)
+# ============================================
+
+# --- OS junk ---
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+*.lnk
+
+# --- Office temp / lock files (PowerPoint, Word, Excel, LibreOffice) ---
+~$*
+.~lock.*#
+*.tmp
+*.bak
+*.asd
+*.wbk
+
+# --- Google Slides / Drive sync leftovers ---
+*.gslides
+*.gdoc
+*.gsheet
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# --- Editor / IDE settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# --- Secrets (never commit these) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# --- Node (reveal.js, Marp, Slidev, etc.) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+dist/
+.slidev/
+
+# --- Python (if you script anything) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- LaTeX / Beamer build artifacts ---
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# --- Recordings / big working files (keep the repo small) ---
+*.mov
+*.mp4
+*.mkv
+*.psd
+*.ai
+*.sketch
+*.fig
+*.zip
+*.7z
+*.rar
+
+# --- Scratch / personal folders ---
+scratch/
+tmp/
+temp/
+drafts/
+notes-private/
+*.private.*
+
+# ============================================
+# NOTE: .pptx, .pdf, .key, .odp, images, and
+# fonts are intentionally NOT ignored, since
+# those are your actual slides.
+# ============================================
